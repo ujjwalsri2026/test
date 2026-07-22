@@ -1,3 +1,5 @@
 this content is in feature one
 
 this content is in line 2 of feature one
+
+this content is in line 3 of feature one
